@@ -5,18 +5,18 @@ stages:
     outs:
     - path: data/raw/observations.parquet
       hash: md5
-      md5: 0ee088490d537180396617422728bf56
-      size: 2214485
+      md5: c6bcdc4fb54f4da531938d373db02e69
+      size: 2215720
   features:
     cmd: python -m src.features.build
     deps:
     - path: data/raw/observations.parquet
       hash: md5
-      md5: 0ee088490d537180396617422728bf56
-      size: 2214485
+      md5: c6bcdc4fb54f4da531938d373db02e69
+      size: 2215720
     - path: src/features
       hash: md5
-      md5: dd01f4caceb366052df8c4f3ab431108.dir
+      md5: 678905e9aa665bc5bcfc1aa03e21d6b9.dir
       size: 18086
       nfiles: 7
     params:
@@ -64,20 +64,20 @@ stages:
     outs:
     - path: data/processed
       hash: md5
-      md5: 3eb82ac534a1cb68b1d0bf9ced56a324.dir
-      size: 262741463
+      md5: 133afb37e447961cbd5b16d0b822b379.dir
+      size: 262811882
       nfiles: 4
   train:
     cmd: python -m src.models.train
     deps:
     - path: data/processed
       hash: md5
-      md5: 3eb82ac534a1cb68b1d0bf9ced56a324.dir
-      size: 262741463
+      md5: 133afb37e447961cbd5b16d0b822b379.dir
+      size: 262811882
       nfiles: 4
     - path: src/models
       hash: md5
-      md5: 35d139312acf736e68e99dd14c6f275b.dir
+      md5: ee2d38621115789ca0edac2939c3fab0.dir
       size: 29098
       nfiles: 12
     params:
@@ -95,9 +95,9 @@ stages:
     outs:
     - path: models/candidate.pt
       hash: md5
-      md5: 837ecbe4e706204d0dcf3ad9372ec852
+      md5: 55c5574aad1495584089eed6ac6d8574
       size: 245668
     - path: reports/metrics.json
       hash: md5
-      md5: 50f8cdfd7affa9848dfc740b472fc8c5
-      size: 550
+      md5: c666f8613f4d18d3081c1f95bfe3abbd
+      size: 552
